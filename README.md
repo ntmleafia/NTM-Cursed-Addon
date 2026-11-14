@@ -2,8 +2,9 @@
 <img width="1624" height="913" alt="lcathumbnail" src="https://github.com/user-attachments/assets/2005e00a-3228-4174-bce6-c4905fddefee" />
 
 Cursed meme edition made into NTM Community Edition addon.
+This repo contains source for 1.12.2 addon. For 26.2+, see [here](https://github.com/mlbv/ntm-next-cursed-addon)
 
-Downloads: https://github.com/ntmleafia/NTM-Cursed-Addon/releases
+Downloads: GitHub Releases and [Curseforge](https://www.curseforge.com/minecraft/mc-mods/ntm-cursed-addon-edition)
 
 Created by me and movblock. Huge thanks to mov for helping a lot to kickstart this addon!<br>
 Developed mostly alone, so the mod's highly unstable. Not recommended to use on servers, but you can if you want to.
