@@ -8,6 +8,7 @@ import com.hbm.render.loader.WaveFrontObjectVAO;
 import com.hbm.render.tileentity.door.IRenderDoors;
 import com.hbm.tileentity.TileEntityDoorGeneric;
 import com.leafia.AddonBase;
+import com.leafia.dev.render.LeafiaItemRenderer;
 import com.leafia.transformer.LeafiaGls;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.OpenGlHelper;
@@ -23,6 +24,29 @@ public class CrimsonDoorLargeRender implements IRenderDoors {
 	public static final CrimsonDoorLargeRender INSTANCE = new CrimsonDoorLargeRender();
 	public static final ResourceLocation tex = getIntegrated("decoration/doors/crimdoorlarge/texture.png");
 	public static final WaveFrontObjectVAO vao = getVAO(getIntegrated("decoration/doors/crimdoorlarge/crimdoorlarge.obj"));
+	public static class CrimsonDoorLargeItemRender extends LeafiaItemRenderer {
+		@Override
+		protected double _sizeReference() {
+			return 9.0;
+		}
+		@Override
+		protected double _itemYoffset() {
+			return 0;
+		}
+		@Override
+		protected ResourceLocation __getTexture() {
+			return tex;
+		}
+		@Override
+		protected WaveFrontObjectVAO __getModel() {
+			return vao;
+		}
+		@Override
+		public void renderCommon() {
+			LeafiaGls.translate(0,-0.75,0);
+			super.renderCommon();
+		}
+	}
 	@Override
 	public void render(TileEntityDoorGeneric te,DoubleBuffer buf) {
 		LeafiaGls.translate(0,0,0);

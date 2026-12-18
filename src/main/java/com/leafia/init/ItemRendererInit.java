@@ -20,6 +20,8 @@ import com.leafia.contents.AddonItems.Shields;
 import com.leafia.contents.bomb.chud.NukeChudRender.NukeChudItemRender;
 import com.leafia.contents.bomb.missile.customnuke.CustomNukeMissileItemRender;
 import com.leafia.contents.building.storage.broof.BroofRender.BroofItemRender;
+import com.leafia.contents.building.doors.renderers.CrimsonDoorSmallRender.CrimsonDoorSmallItemRender;
+import com.leafia.contents.building.doors.renderers.CrimsonDoorLargeRender.CrimsonDoorLargeItemRender;
 import com.leafia.contents.building.doors.renderers.ReactorDoorRender.ReactorDoorItemRender;
 import com.leafia.contents.building.light.LightRender.LightItemRender;
 import com.leafia.contents.building.sign.SignRender.SignItemRender;
@@ -141,6 +143,8 @@ public class ItemRendererInit {
 
 		register(AddonBlocks.hp_boiler,new HPBoilerItemRender());
 
+		register(AddonBlocks.crimson_door_small,new CrimsonDoorSmallItemRender());
+		register(AddonBlocks.crimson_door_large,new CrimsonDoorLargeItemRender());
 		register(AddonBlocks.reactor_door,new ReactorDoorItemRender());
 
 		register(AddonBlocks.sellacity_rack,new RackItemRender());
